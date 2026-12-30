@@ -20,6 +20,5 @@ jobs:
         with:
           colors: dark
           include-title: false
-          custom-title: nocturn3829p | GitHub Statistics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
