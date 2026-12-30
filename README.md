@@ -1,41 +1,52 @@
-# `nocturn3829p`
+# nocturn3829p
 
-### Linux Enthusiast · Developer · System Customization
+**Linux Enthusiast · Developer · System Customization**
 
-Hello! I'm **nocturn3829p**, passionate about Linux, technology, system customization and software development.
+<p align="center">
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
 
-Currently exploring the Arch Linux ecosystem and building my own environment with Hyprland.
+## About Me
 
-### Languages & Technologies
+I'm a Linux enthusiast and developer interested in programming, system customization, and building personalized desktop environments.
 
-![Bash](https://img.shields.io/badge/Bash-121212?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-121212?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-121212?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-121212?style=flat-square&logo=css3&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-121212?style=flat-square&logo=lua&logoColor=white)
+Currently running **Arch Linux** with **Hyprland**, exploring new technologies and improving my development skills.
 
-### Environment & Tools
+## Languages & Technologies
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-121212?style=flat-square&logo=archlinux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-121212?style=flat-square&logo=hyprland&logoColor=white)
-![Kitty](https://img.shields.io/badge/Kitty-121212?style=flat-square&logo=gnometerminal&logoColor=white)
-![Git](https://img.shields.io/badge/Git-121212?style=flat-square&logo=git&logoColor=white)
+- Bash / Shell Script
+- Python
+- JavaScript
+- HTML & CSS
+- Lua
+- JSON
 
-### GitHub Statistics
+## Environment
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nocturn3829p&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff)
+- **OS:** Arch Linux
+- **Window Manager:** Hyprland
+- **Terminal:** Kitty
+- **Package Managers:** Pacman, Yay
+- **Desktop Tools:** Waybar, Rofi
+- **Other:** Personal dotfiles and system configurations
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nocturn3829p&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa)
+## Currently Exploring
 
-### Currently Exploring
+- Linux customization and automation
+- Shell scripting
+- Python and JavaScript development
+- Web development
+- Personalized desktop environments
 
-- Linux system customization.
-- Shell scripting and automation.
-- Python and JavaScript development.
-- Web development.
-- Personalized desktop environments.
+## Projects
+
+Check out my repositories to see my experiments, configurations, and projects.
 
 ---
 
-*Building, learning and experimenting — one line at a time.*
+<p align="center">
+  <sub>Building, learning, and improving every day.</sub>
+</p>
