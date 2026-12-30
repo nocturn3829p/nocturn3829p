@@ -12,8 +12,10 @@ I enjoy creating personalized workflows, experimenting with configurations and l
 
 - **Bash / Shell Script** — Terminal workflows, automation and system management.
 - **Python** — Scripting, automation and application development.
-- **Lua** — Configuration and customization.
+- **JavaScript** — Interactive web development and application logic.
+- **HTML** — Web structure and markup.
 - **CSS** — Interface styling and visual customization.
+- **Lua** — Configuration and customization.
 - **JSON** — Configuration and structured data.
 
 ### Environment
@@ -28,7 +30,8 @@ I enjoy creating personalized workflows, experimenting with configurations and l
 
 - Linux system customization.
 - Shell scripting and automation.
-- Python development.
+- Python and JavaScript development.
+- Web development.
 - Building a clean, efficient and personalized desktop environment.
 
 ---
