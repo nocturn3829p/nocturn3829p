@@ -4,7 +4,6 @@
 
 ![Arch Linux](https://img.shields.io/badge/ARCH_LINUX-FFFFFF?style=for-the-badge&logo=archlinux&logoColor=000000)
 ![Hyprland](https://img.shields.io/badge/HYPRLAND-FFFFFF?style=for-the-badge&logo=hyprland&logoColor=000000)
-![Rust](https://img.shields.io/badge/RUST-FFFFFF?style=for-the-badge&logo=rust&logoColor=000000)
 
 ---
 
